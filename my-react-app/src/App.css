@@ -1,0 +1,81 @@
+/* Сброс стилей и базовый шрифт */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Courier New", monospace;
+}
+
+/* Фон страницы */
+body {
+  height: 100vh;
+  background: url("/images/Background.png") no-repeat center / cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* затемнение фона */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 0;
+}
+
+/* карточка с цитатой */
+.quote-card {
+  position: relative;
+  z-index: 1;
+  width: 360px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+/* текст цитаты */
+.quote-text {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* линия-разделитель */
+.divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.25);
+  margin-bottom: 15px;
+}
+
+/* нижняя часть карточки (автор + кнопка) */
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* автор цитаты */
+.author {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* кнопка смены цитаты */
+button {
+  background: url("/images/Random-Quote.png") no-repeat center / cover;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: transparent; /* скрыть текст */
+  font-size: 0;       /* если текст есть */
+}
+
+/* эффект наведения кнопки */
+button:hover {
+  opacity: 0.8;
+}
